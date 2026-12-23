@@ -40,7 +40,7 @@
 ![JSON](https://img.shields.io/badge/JSON-000000?style=flat-square&logo=JSON&logoColor=white)
 
 
-![Visitas](https://komarev.com/ghpvc/?username=TU_USUARIO&label=Visitas&color=blue)
+![Visitas](https://komarev.com/ghpvc/?username=Mateoap238&label=Visitas&color=blue)
 <!--### <picture> <img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/IDEs.gif?raw=true" width = 20px>  </picture> IDEs
 
 ![Visual Studio Code](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=flat-square&logo=Visual-Studio-Code&logoColor=white)
